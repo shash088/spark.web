@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#191331">
+  <title>SPARK · Student workspace</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/jsQR.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <aside class="rail">
+    <a href="#home" class="brand"><span class="logo" aria-hidden="true">✦</span>SPARK</a>
+    <nav aria-label="Workspace">
+      <a href="#home" data-tab="home"><span aria-hidden="true">◇</span>Overview</a>
+      <a href="#attendance" data-tab="attendance"><span aria-hidden="true">◴</span>Attendance</a>
+      <a href="#classes" data-tab="classes"><span aria-hidden="true">▦</span>Classes</a>
+      <a href="#mess" data-tab="mess"><span aria-hidden="true">◉</span>Mess</a>
+      <a href="#circle" data-tab="circle"><span aria-hidden="true">♧</span>Circle</a>
+      <a href="#settings" data-tab="settings"><span aria-hidden="true">⚙</span>Settings</a>
+    </nav>
+    <div class="campus"><span class="campus-icon" aria-hidden="true">⌂</span><div>SRMIST<small>Ghaziabad campus</small></div></div>
+  </aside>
+  <main id="main" tabindex="-1">
+    <header class="bar"><span>Ghaziabad campus</span><button id="scan" type="button" class="secondary">Scan QR</button></header>
+    <section id="page" aria-live="off"></section>
+  </main>
+  <dialog id="dialog"></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
